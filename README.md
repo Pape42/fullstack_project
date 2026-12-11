@@ -19,7 +19,7 @@ php artisan key:generate
 ```
 
 Configurer MySQL dans `.env` :
-
+"RETIRER LES "#" DB_USERNAME ET DB_PASSWORD si il s'affiche.
 ```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
